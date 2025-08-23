@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cake Shop</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for better typography -->
+    <link href="https://fonts.googleapis.com/css?family=Pacifico|Poppins:400,600&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1>Welcome to Cake Shop</h1>
+    <nav>
+        <a href="#cakes">Cake Varieties</a>
+        <a href="#custom">Custom Cake</a>
+    </nav>
+</header>
+
+<!-- Hero/About Section -->
+<section id="about" class="hero-section">
+    <div class="hero-content">
+        <h2>Delicious Cakes for Every Occasion</h2>
+        <p>
+            At Cake Shop, we believe every celebration deserves a special treat! Our cakes are crafted with the finest ingredients, bursting with flavor and creativity. Whether you crave classic chocolate, elegant red velvet, or want to design your own custom masterpiece, we have something for everyone. Enjoy browsing our varieties and let us make your moments sweeter!
+        </p>
+    </div>
+</section>
+
+<section id="cakes">
+    <h2>Our Cake Varieties</h2>
+    <div id="cake-list">
+        <div class="cake-item">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.huOdn1OsDwfnXZ_3HACf_gHaF-?pid=Api&P=0&h=220" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Weight: 2.2 lbs</p>
+            <p>Price: $20</p>
+            <button onclick="buyNow('Chocolate Cake', 20)">Buy Now</button>
+            <button onclick="addToCart('Chocolate Cake', 20)">Add to Cart</button>
+        </div>
+        <div class="cake-item">
+            <img src="https://www.amazingcakeideas.com/wp-content/uploads/2015/11/Beautiful-Wedding-Cake.jpg" alt="Vanilla Cake">
+            <h3>Vanilla Cake</h3>
+            <p>Weight: 2.2 lbs</p>
+            <p>Price: $18</p>
+            <button onclick="buyNow('Vanilla Cake', 18)">Buy Now</button>
+            <button onclick="addToCart('Vanilla Cake', 18)">Add to Cart</button>
+        </div>
+        <div class="cake-item">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.b8CNRf3UvNM2kp-0dJn3vwHaHD?pid=Api&P=0&h=220" alt="Red Velvet Cake">
+            <h3>Red Velvet Cake</h3>
+            <p>Weight: 3.3 lbs</p>
+            <p>Price: $22</p>
+            <button onclick="buyNow('Red Velvet Cake', 22)">Buy Now</button>
+            <button onclick="addToCart('Red Velvet Cake', 22)">Add to Cart</button>
+        </div>
+        <div class="cake-item">
+            <img src="https://tse3.mm.bing.net/th/id/OIP._Qcc4uJ23CeY2fby_azAOAHaGM?pid=Api&P=0&h=220" alt="Black Forest Cake">
+            <h3>Black Forest Cake</h3>
+            <p>Weight: 2.2 lbs</p>
+            <p>Price: $21</p>
+            <button onclick="buyNow('Black Forest Cake', 21)">Buy Now</button>
+            <button onclick="addToCart('Black Forest Cake', 21)">Add to Cart</button>
+        </div>
+        <div class="cake-item">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.OXKSh_iCkclSlWN07NmNpwHaJQ?pid=Api&P=0&h=220" alt="Pineapple Cake">
+            <h3>Pineapple Cake</h3>
+            <p>Weight: 2.2 lbs</p>
+            <p>Price: $19</p>
+            <button onclick="buyNow('Pineapple Cake', 19)">Buy Now</button>
+            <button onclick="addToCart('Pineapple Cake', 19)">Add to Cart</button>
+        </div>
+        <div class="cake-item">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.h1zAgk9VIfTk9S2UxpDMkAHaEo?pid=Api&P=0&h=220" alt="Fruit Cake">
+            <h3>Fruit Cake</h3>
+            <p>Weight: 2.6 lbs</p>
+            <p>Price: $23</p>
+            <button onclick="buyNow('Fruit Cake', 23)">Buy Now</button>
+            <button onclick="addToCart('Fruit Cake', 23)">Add to Cart</button>
+        </div>
+    </div>
+    <div id="cart-message" style="margin-top:20px;color:#6a0572;font-weight:bold;"></div>
+</section>
+
+<section id="custom">
+    <h2>Make Your Custom Cake</h2>
+    <form id="custom-cake-form">
+        <label for="flavor">Choose Flavor:</label>
+        <select name="flavor" id="flavor" required>
+            <option value="">Select flavor</option>
+            <option value="Chocolate">Chocolate</option>
+            <option value="Vanilla">Vanilla</option>
+            <option value="Red Velvet">Red Velvet</option>
+            <option value="Black Forest">Black Forest</option>
+            <option value="Pineapple">Pineapple</option>
+            <option value="Fruit">Fruit</option>
+        </select>
+        <label for="size">Cake Size:</label>
+        <select name="size" id="size" required>
+            <option value="">Select size</option>
+            <option value="1 lbs">1 lbs</option>
+            <option value="2 lbs">2 lbs</option>
+            <option value="3 lbs">3 lbs</option>
+            <option value="5 lbs">5 lbs</option>
+        </select>
+        <label for="shape">Cake Shape:</label>
+        <select name="shape" id="shape" required>
+            <option value="">Select shape</option>
+            <option value="Round">Round</option>
+            <option value="Square">Square</option>
+            <option value="Heart">Heart</option>
+            <option value="Rectangle">Rectangle</option>
+        </select>
+        <label for="color">Cake Color:</label>
+        <input type="color" name="color" id="color" value="#ffe0e0">
+        <label for="message">Message on Cake:</label>
+        <input type="text" name="message" id="message" placeholder="Happy Birthday, Congratulations, etc.">
+        <label for="image">Upload Reference Image (optional):</label>
+        <input type="file" name="image" id="image" accept="image/*">
+        <button type="submit">Order Custom Cake</button>
+    </form>
+    <div id="custom-cake-preview" style="margin-top:20px;"></div>
+    <div id="custom-cake-result"></div>
+</section>
+
+<!-- Customer Reviews Section -->
+<section id="reviews" class="reviews-section">
+    <h2>Customer Reviews</h2>
+    <div class="review">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer" class="review-img">
+        <div>
+            <strong>Sarah K.</strong>
+            <span class="stars">★★★★★</span>
+            <p>"The chocolate cake was amazing! Fast delivery and beautiful design."</p>
+        </div>
+    </div>
+    <div class="review">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer" class="review-img">
+        <div>
+            <strong>Mike D.</strong>
+            <span class="stars">★★★★★</span>
+            <p>"Loved the custom cake feature. My birthday cake was perfect!"</p>
+        </div>
+    </div>
+</section>
+
+<section id="cart" class="cart-section" style="display:none;">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div id="cart-empty" style="display:none; color:#6a0572; font-weight:bold;">Your cart is empty.</div>
+    <div id="cart-total" style="margin:18px 0; font-size:1.2em; color:#6a0572; font-weight:bold;"></div>
+    <button id="order-complete" class="cart-btn" style="display:none;">Order Complete</button>
+    <button id="back-to-cakes" class="cart-btn">Back to Cakes</button>
+    <div id="order-message" style="margin-top:18px; color:#6a0572; font-weight:bold;"></div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2025 Cake Shop. All rights reserved.</p>
+        <p>Made with <span style="color:#ffb6b9;">&#10084;</span> for cake lovers.</p>
+        <p>
+            <a href="mailto:info@cakeshop.com" style="color:#6a0572;text-decoration:none;">Contact Us</a>
+        </p>
+    </div>
+</footer>
+
+<script>
+    // Custom Cake Preview
+    document.getElementById('custom-cake-form').addEventListener('input', function() {
+        const flavor = document.getElementById('flavor').value;
+        const size = document.getElementById('size').value;
+        const shape = document.getElementById('shape').value;
+        const color = document.getElementById('color').value;
+        const message = document.getElementById('message').value;
+        let previewHtml = `<div style="padding:16px;border-radius:12px;background:${color};max-width:350px;margin:auto;text-align:center;transition:background 0.3s;">
+            <strong>${flavor ? flavor : 'Cake'}</strong> <br>
+            <span>${size ? size : ''} ${shape ? shape : ''}</span><br>
+            <span style="font-style:italic;">${message}</span>
+        </div>`;
+        document.getElementById('custom-cake-preview').innerHTML = previewHtml;
+    });
+
+    // Show Cart Section and Hide Cakes Section
+    function showCart() {
+        document.getElementById('cakes').style.display = 'none';
+        document.getElementById('custom').style.display = 'none';
+        document.getElementById('cart').style.display = 'block';
+        renderCart();
+    }
+
+    // Back to Cakes Section
+    document.getElementById('back-to-cakes').onclick = function() {
+        document.getElementById('cart').style.display = 'none';
+        document.getElementById('cakes').style.display = 'block';
+        document.getElementById('custom').style.display = 'block';
+        document.getElementById('order-message').innerText = '';
+    };
+
+    // Add to Cart button handler (for both Buy Now and Add to Cart)
+    function addToCart(cakeName, price, customDetails = null) {
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+        if (customDetails) {
+            cart.push({ name: cakeName, price: price, custom: customDetails });
+        } else {
+            cart.push({ name: cakeName, price: price });
+        }
+        localStorage.setItem('cart', JSON.stringify(cart));
+        showCart();
+    }
+
+    // Buy Now button handler
+    function buyNow(cakeName, price) {
+        addToCart(cakeName, price);
+    }
+
+    // Render Cart Items and Total
+    function renderCart() {
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+        const cartItemsDiv = document.getElementById('cart-items');
+        cartItemsDiv.innerHTML = '';
+        let total = 0;
+        if (cart.length === 0) {
+            document.getElementById('cart-empty').style.display = 'block';
+            document.getElementById('order-complete').style.display = 'none';
+            document.getElementById('cart-total').innerText = '';
+            return;
+        } else {
+            document.getElementById('cart-empty').style.display = 'none';
+            document.getElementById('order-complete').style.display = 'inline-block';
+        }
+        cart.forEach((item, idx) => {
+            total += Number(item.price);
+            let details = '';
+            if (item.custom) {
+                details = `<div style="font-size:0.95em; color:#6a0572;">
+                    <em>Custom: ${item.custom.flavor}, ${item.custom.size}, ${item.custom.shape}, "${item.custom.message}"</em>
+                </div>`;
+            }
+            const div = document.createElement('div');
+            div.className = 'cart-item';
+            div.innerHTML = `
+                <span><strong>${item.name}</strong> - $${item.price}</span>
+                ${details}
+                <button class="remove-btn" onclick="removeFromCart(${idx})">Remove</button>
+            `;
+            cartItemsDiv.appendChild(div);
+        });
+        document.getElementById('cart-total').innerText = "Total: $" + total;
+    }
+
+    // Remove Item from Cart
+    function removeFromCart(index) {
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+        cart.splice(index, 1);
+        localStorage.setItem('cart', JSON.stringify(cart));
+        renderCart();
+    }
+
+    // Submit Order to Backend
+    function submitOrderToBackend(cart) {
+        fetch('order.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ cart })
+        })
+        .then(response => response.text())
+        .then(result => {
+            document.getElementById('order-message').innerText = result;
+        });
+    }
+
+    // Order Complete
+    document.getElementById('order-complete').onclick = function() {
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+        submitOrderToBackend(cart);
+        localStorage.removeItem('cart');
+        renderCart();
+        document.getElementById('order-complete').style.display = 'none';
+    };
+
+    // Custom Cake Form Submission
+    document.getElementById('custom-cake-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const flavor = document.getElementById('flavor').value;
+        const size = document.getElementById('size').value;
+        const shape = document.getElementById('shape').value;
+        const color = document.getElementById('color').value;
+        const message = document.getElementById('message').value;
+        // You can set a fixed price or calculate based on size/flavor
+        const price = size === "1 lbs" ? 15 : size === "2 lbs" ? 25 : size === "3 lbs" ? 35 : 50;
+        const customDetails = { flavor, size, shape, color, message };
+        addToCart("Custom Cake", price, customDetails);
+        document.getElementById('custom-cake-form').reset();
+        document.getElementById('custom-cake-preview').innerHTML = '';
+    });
+</script>
+</body>
+</html>
