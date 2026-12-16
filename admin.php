@@ -1,5 +1,4 @@
 <?php
-<!-- filepath: c:\Users\dell\Downloads\project\admin.php -->
 // Simple password protection
 session_start();
 $admin_password = 'admin123'; // Change this!
